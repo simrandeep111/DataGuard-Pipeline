@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: stg_customers
+    columns:
+      - name: raw_customer_id
+        tests:
+          - not_null
+          - unique
+      - name: email
+        tests:
+          - not_null

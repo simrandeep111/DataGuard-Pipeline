@@ -1,0 +1,11 @@
+checks for raw_customers:
+  - row_count > 0
+  - missing_count(raw_customer_id) = 0
+  - duplicate_count(raw_customer_id) = 0
+  - missing_count(email) = 0
+
+checks for raw_orders:
+  - row_count > 0
+  - missing_count(raw_order_id) = 0
+  - duplicate_count(raw_order_id) = 0
+  - missing_count(raw_customer_id) = 0

@@ -1,0 +1,4 @@
+dbt-core
+dbt-postgres
+soda-core
+soda-core-postgres

@@ -1,0 +1,8 @@
+data_source analytics_postgres:
+  type: postgres
+  host: analytics_postgres
+  port: 5432
+  username: analytics
+  password: analytics
+  database: analytics
+  schema: public

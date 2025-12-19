@@ -1,0 +1,23 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Airflow
+airflow/logs/*
+!airflow/logs/.gitkeep
+airflow/plugins/__pycache__/
+
+# Docker volumes
+postgres_airflow_data/
+postgres_analytics_data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Environment
+.env
+*.log
